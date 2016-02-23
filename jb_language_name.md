@@ -1,1 +1,0 @@
-jb_language_name
