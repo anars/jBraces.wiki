@@ -1,1 +1,0 @@
-jb_locale_name
