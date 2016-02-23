@@ -1,13 +1,13 @@
 ## Syntax:
 
 ```
-{random_number:...:...}
+{number:...:...}
 ```
 
 ## Examples:
 
 ```
-{random_number:1:100}
+{number:1:100}
 ```
 
 Picks a number between 1 and 100
