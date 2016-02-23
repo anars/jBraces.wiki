@@ -13,9 +13,3 @@
 ```
 {draw:red:yellow:green}
 ```
-
-```
-{draw:red:yellow:green}
-```
-
-
