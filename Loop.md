@@ -11,5 +11,5 @@
 ```
 {loop:days}
 {get:days.-value}
-{/if:days}
+{/loop:days}
 ```
