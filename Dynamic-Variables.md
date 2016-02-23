@@ -1,13 +1,13 @@
--value
+-first
 
--offset
+-last
 
 -length
 
--first
-
--second
+-offset
 
 -penultimate
 
--last
+-second
+
+-value
